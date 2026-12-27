@@ -471,6 +471,14 @@ npm run build
 
 ---
 
+## 🙏 Créditos
+
+O Riddlezinho original foi criado por **Artur Freitas (Sr. RZ)**. Este repositório é uma
+adaptação feita para preservar o jogo. **Victor Rocha** também mantém uma versão no ar, em
+[riddlezinho.com.br](https://riddlezinho.com.br/).
+
+---
+
 <div align="center">
 
 **Feito com ❤️ em TypeScript**

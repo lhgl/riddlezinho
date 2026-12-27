@@ -539,14 +539,14 @@ const phases: Phases = {
     image: null,
     hint: 'Literatura'
   },
-  fase57: {
-    id: 'fase57',
+  cliquemagico: {
+    id: 'cliquemagico',
     number: 57,
     level: 2,
-    name: 'Fase 57 - Em desenvolvimento',
+    name: 'Fase 57 - É preciso ter FÉ',
     type: 'passcode',
     image: null,
-    hint: 'Em breve'
+    hint: 'Autor da música'
   },
   miltonnascimento: {
     id: 'miltonnascimento',

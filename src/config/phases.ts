@@ -116,10 +116,10 @@ const phases: Phases = {
     id: 'vangogh',
     number: 10,
     level: 1,
-    name: 'Fase 10 - Um artista desconfortável',
+    name: 'Fase 10 - Domina o horizonte da FORMOSA capital',
     type: 'passcode',
     image: null,
-    hint: 'Perdeu uma orelha'
+    hint: 'Mais de cem andares'
   },
   burjdubai: {
     id: 'burjdubai',
@@ -143,10 +143,10 @@ const phases: Phases = {
     id: 'pedraderoseta',
     number: 13,
     level: 1,
-    name: 'Fase 13 - Chave do Egito',
+    name: 'Fase 13 - E dá-lhe vitamina C...',
     type: 'passcode',
     image: null,
-    hint: 'Decifrou os hieróglifos egípcios'
+    hint: 'Consertamos seu automóvel'
   },
   holanda: {
     id: 'holanda',
@@ -161,10 +161,10 @@ const phases: Phases = {
     id: 'catacrese',
     number: 15,
     level: 1,
-    name: 'Fase 15 - Figura de linguagem',
+    name: 'Fase 15 - Quem é essa mulher que canta sempre esse lamento?',
     type: 'passcode',
     image: null,
-    hint: 'Asas do avião, perna da mesa'
+    hint: 'Orlando furioso'
   },
   hipogrifo: {
     id: 'hipogrifo',
@@ -332,86 +332,95 @@ const phases: Phases = {
   // Passagem para Nível 2
   '05151402': {
     id: '05151402',
-    number: 34,
+    number: 33,
     level: 1,
-    name: 'Fase 34 - Transição Nível 2',
+    name: 'Fim do Nível 1 - Transição Nível 2',
     type: 'passcode',
     image: null,
     hint: 'antonio / pollaiolo'
   },
 
-  // NÍVEL 2 - Fases de 35 em diante
+  // NÍVEL 2 - Fases de 34 em diante
   antoniopollaiolo: {
     id: 'antoniopollaiolo',
-    number: 35,
+    number: 34,
     level: 2,
-    name: 'Fase 35 - Pintor renascentista',
+    name: 'Fase 34 - Pintor renascentista',
     type: 'passcode',
     image: null,
     hint: 'Famoso por representar a musculatura'
   },
   fado: {
     id: 'fado',
-    number: 36,
+    number: 35,
     level: 2,
-    name: 'Fase 36 - Música portuguesa',
+    name: 'Fase 35 - Música portuguesa',
     type: 'passcode',
     image: '/images/fases/duas_ordens.jpeg',
     hint: 'Saudade e melancolia'
   },
   tomriddle: {
     id: 'tomriddle',
-    number: 37,
+    number: 36,
     level: 2,
-    name: 'Fase 37 - Lorde das trevas',
+    name: 'Fase 36 - Lorde das trevas',
     type: 'passcode',
     image: null,
     hint: 'Voldemort'
   },
   soccer: {
     id: 'soccer',
-    number: 38,
+    number: 37,
     level: 2,
-    name: 'Fase 38 - Futebol',
+    name: 'Fase 37 - Futebol',
     type: 'passcode',
     image: '/images/fases/2.brasil.jpg',
     hint: 'Esporte mais popular'
   },
   yijetuan: {
     id: 'yijetuan',
-    number: 39,
+    number: 38,
     level: 2,
-    name: 'Fase 39 - Evento histórico',
+    name: 'Fase 38 - Evento histórico',
     type: 'passcode',
     image: '/images/fases/1991.jpg',
     hint: 'Ano importante'
   },
   chateaubriand: {
     id: 'chateaubriand',
-    number: 40,
+    number: 39,
     level: 2,
-    name: 'Fase 40 - Escritor francês',
+    name: 'Fase 39 - Escritor francês',
     type: 'passcode',
     image: null,
     hint: 'Romantismo'
   },
   cigarro: {
     id: 'cigarro',
-    number: 41,
+    number: 40,
     level: 2,
-    name: 'Fase 41 - Vício',
+    name: 'Fase 40 - Vício',
     type: 'passcode',
     image: null,
     hint: 'Faz mal à saúde'
   },
   cemdolares: {
     id: 'cemdolares',
-    number: 42,
+    number: 41,
     level: 2,
-    name: 'Fase 42 - Nota americana',
+    name: 'Fase 41 - Nota americana',
     type: 'passcode',
     image: null,
     hint: 'Benjamin Franklin'
+  },
+  rapanui: {
+    id: 'rapanui',
+    number: 42,
+    level: 2,
+    name: 'Fase 42 - Um problema recorrente',
+    type: 'passcode',
+    image: null,
+    hint: 'Quando Dürer errou'
   },
   umbigo: {
     id: 'umbigo',
@@ -431,14 +440,14 @@ const phases: Phases = {
     image: null,
     hint: 'Jornal britânico'
   },
-  fase45: {
-    id: 'fase45',
+  '1911': {
+    id: '1911',
     number: 45,
     level: 2,
-    name: 'Fase 45 - Em desenvolvimento',
+    name: 'Fase 45 - Gravou com Pink Floyd',
     type: 'passcode',
     image: null,
-    hint: 'Em breve'
+    hint: 'Nome da faixa'
   },
   keeptalking: {
     id: 'keeptalking',
@@ -458,14 +467,14 @@ const phases: Phases = {
     image: null,
     hint: 'Like'
   },
-  fase48: {
-    id: 'fase48',
+  manray: {
+    id: 'manray',
     number: 48,
     level: 2,
-    name: 'Fase 48 - Em desenvolvimento',
+    name: 'Fase 48 - O que há na marca de ferro?',
     type: 'passcode',
     image: null,
-    hint: 'Em breve'
+    hint: 'RGB (255 - 0 - 0)'
   },
   rrd: {
     id: 'rrd',
@@ -476,14 +485,14 @@ const phases: Phases = {
     image: null,
     hint: 'Três letras'
   },
-  fase50: {
-    id: 'fase50',
+  mastim: {
+    id: 'mastim',
     number: 50,
     level: 2,
-    name: 'Fase 50 - Marco',
+    name: 'Fase 50 - Pense rápido!!!',
     type: 'passcode',
     image: null,
-    hint: 'Metade de 100'
+    hint: 'Complete!'
   },
   mastimnapolitano: {
     id: 'mastimnapolitano',
@@ -503,14 +512,14 @@ const phases: Phases = {
     image: '/images/fases/brahma.jpg',
     hint: 'Hiroshima'
   },
-  fase53: {
-    id: 'fase53',
+  bigode: {
+    id: 'bigode',
     number: 53,
     level: 2,
-    name: 'Fase 53 - Em desenvolvimento',
+    name: 'Fase 53 - Eu não entro em avião!',
     type: 'passcode',
     image: null,
-    hint: 'Em breve'
+    hint: 'Viajar a pé?'
   },
   volkswagen: {
     id: 'volkswagen',
@@ -575,14 +584,14 @@ const phases: Phases = {
     image: null,
     hint: 'Cifra'
   },
-  fase61: {
-    id: 'fase61',
+  michaelguerin: {
+    id: 'michaelguerin',
     number: 61,
     level: 2,
-    name: 'Fase 61 - Em desenvolvimento',
+    name: 'Fase 61 - Lembra da (argh!) fase 33?',
     type: 'passcode',
     image: null,
-    hint: 'Em breve'
+    hint: 'Em português'
   },
   saomartinho: {
     id: 'saomartinho',
@@ -593,14 +602,14 @@ const phases: Phases = {
     image: null,
     hint: 'Cavalo'
   },
-  fase63: {
-    id: 'fase63',
+  africander: {
+    id: 'africander',
     number: 63,
     level: 2,
-    name: 'Fase 63 - Em desenvolvimento',
+    name: 'Fase 63 - Estado físico da matéria',
     type: 'passcode',
     image: null,
-    hint: 'Em breve'
+    hint: 'No meu peito eu sentia o teu coração'
   },
   fase64: {
     id: 'fase64',
@@ -647,14 +656,14 @@ const phases: Phases = {
     image: null,
     hint: 'Ford'
   },
-  fase69: {
-    id: 'fase69',
+  vishnu: {
+    id: 'vishnu',
     number: 69,
     level: 2,
-    name: 'Fase 69 - Em desenvolvimento',
+    name: 'Fase 69 - Duas homenagens similares...',
     type: 'passcode',
     image: null,
-    hint: 'Em breve'
+    hint: 'Paolo Veronese'
   },
   corfix: {
     id: 'corfix',

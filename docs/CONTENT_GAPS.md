@@ -3,7 +3,7 @@
 Este documento lista o **conteúdo de jogo que ainda precisa ser fornecido** para que o
 RiddleZinho fique 100% completo. A engine, as rotas, a autenticação, o placar e todas as
 fases já renderizam corretamente — o que falta são **imagens-pista originais** (que não
-foram migradas do blog original) e o **enigma de 18 fases** que hoje são marcadas como
+foram migradas do blog original) e o **enigma de 17 fases** que hoje são marcadas como
 "em construção".
 
 > **Importante:** o código está pronto para publicação. Nenhuma das lacunas abaixo quebra
@@ -17,7 +17,7 @@ foram migradas do blog original) e o **enigma de 18 fases** que hoje são marcad
 ## 🖼️ 1. Imagens-pista ausentes
 
 O jogo original (riddlezinho.blogspot.com) usava uma imagem como pista em várias fases.
-Durante a migração para esta arquitetura, **61 imagens não foram copiadas** para o
+Durante a migração para esta arquitetura, **65 imagens não foram copiadas** para o
 repositório. Cada fase abaixo espera um arquivo com o **nome exato** indicado.
 
 ### Como restaurar
@@ -27,14 +27,11 @@ repositório. Cada fase abaixo espera um arquivo com o **nome exato** indicado.
    (respeitando maiúsculas/minúsculas e extensão).
 3. Pronto — a imagem passa a aparecer automaticamente na fase; nenhum código precisa mudar.
 
-> As views legadas referenciam a imagem pelo nome simples (ex.: `src="rosa.jpg"`). O
-> servidor Express serve `public/` na raiz, então o caminho efetivo é
-> `public/images/fases/<arquivo>`. Para novas fases, prefira o caminho absoluto
-> `/images/fases/<arquivo>`.
+> As views referenciam as imagens pelo caminho absoluto `/images/fases/<arquivo>`, que o
+> servidor Express entrega a partir de `public/images/fases/`.
 
 | Fase | ID | Arquivo(s) de imagem esperado(s) |
 |-----:|----|----------------------------------|
-| 6 | `atila` | `hun.jpg` |
 | 7 | `xadrez` | `ioio.jpg` |
 | 8 | `io` | `muitas_pilulas.jpg` |
 | 9 | `hipocondria` | `van.jpg` |
@@ -67,6 +64,7 @@ repositório. Cada fase abaixo espera um arquivo com o **nome exato** indicado.
 | 40 | `chateaubriand` | `com_charme.jpg` |
 | 41 | `cigarro` | `notebook.jpg` |
 | 42 | `cemdolares` | `misterio_desvendado.jpg` |
+| 43 | `umbigo` | `chafariz.jpg` |
 | 44 | `timesnewroman` | `para_jogadores.jpg` |
 | 46 | `keeptalking` | `pontos.jpg` |
 | 47 | `trevorjackson` | `apenas_um_homem.jpg` |
@@ -76,6 +74,7 @@ repositório. Cada fase abaixo espera um arquivo com o **nome exato** indicado.
 | 54 | `volkswagen` | `culinaria_riddle.jpg` |
 | 55 | `impostoderenda` | `pierre.jpg` |
 | 56 | `seispoemas` | `olho_vivo.jpg` |
+| 57 | `cliquemagico` | `notas.jpg` |
 | 58 | `miltonnascimento` | `desenho_animado.jpg` |
 | 59 | `pauloleminski` | `cifra.jpg` |
 | 60 | `yfotmydfelx` | `road.jpg` |
@@ -100,7 +99,7 @@ repositório. Cada fase abaixo espera um arquivo com o **nome exato** indicado.
 
 ## 🚧 2. Fases em construção (enigma pendente)
 
-As 18 fases abaixo existem na jornada (Nível 2) mas ainda **não têm enigma**. Elas foram
+As 17 fases abaixo existem na jornada (Nível 2) mas ainda **não têm enigma**. Elas foram
 recuperadas de arquivos corrompidos e agora exibem uma página limpa e válida ("fase em
 construção") com o campo de senha — de modo que quem já conhece a resposta consegue seguir.
 
@@ -114,7 +113,6 @@ adicionando o texto/imagem do enigma. A **senha** de cada uma já é definida pe
 | 48 | `fase48` | Nível 2 |
 | 50 | `fase50` | Nível 2 |
 | 53 | `fase53` | Nível 2 |
-| 57 | `fase57` | Nível 2 |
 | 61 | `fase61` | Nível 2 |
 | 63 | `fase63` | Nível 2 |
 | 69 | `fase69` | Nível 2 |
@@ -138,7 +136,8 @@ automaticamente** qualquer `<img>` que não conseguir carregar, evitando o ícon
 "imagem quebrada". Assim que o arquivo correto é adicionado a `public/images/fases/`, a
 imagem volta a aparecer sem nenhuma outra alteração.
 
-## 🗂️ Assets órfãos
+## 🧾 Outras lacunas conhecidas
 
-- `public/images/fases/prisao.jpg` existe no repositório mas não é referenciado por
-  nenhuma fase. Pode ser aproveitado por uma fase futura ou removido.
+- As fases 10 (`vangogh`), 13 (`pedraderoseta`) e 15 (`catacrese`) estão com **texto que não é
+  do jogo original**. O texto, o título e a imagem originais ainda precisam ser recuperados.
+- A fase 42 original (`rapanui`) não existe no projeto: a resposta da fase 41 leva a erro.

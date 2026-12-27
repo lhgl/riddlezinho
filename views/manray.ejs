@@ -18,7 +18,7 @@
     <link href="/styles/fases.css" rel="stylesheet">
     <link href="/styles/custom.css" rel="stylesheet">
     <script async src="/scripts/fases.js"></script>
-    <title><%= phase.name %></title>
+    <title>O que há na marca de ferro?</title>
 </head>
 <body>
 
@@ -34,22 +34,15 @@
     <span class="level-badge">Nível <span class="level-number"><%= phase.level %></span></span>
 </div>
 
-<h1 class="fase-titulo center">Fase <%= phase.number %></h1>
-
-<div class="center fase-construcao">
-    <p class="frase-fase center">🚧 Esta fase ainda está em construção.</p>
-    <p class="center">
-        O enigma desta fase será publicado em breve. Se você já conhece a senha,
-        digite-a abaixo para continuar sua jornada.
-    </p>
+<h1 class="fase-titulo center">Fase 48</h1>
+<p class="frase-escondida center" style="font: small 'Times New Roman'; margin-bottom: 1rem;">
+    a&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; v&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; i&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; d&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; a&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; o&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; o&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; e&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; s&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; t&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; e
+</p>
+<div class="center">
+    <img src="/images/fases/correnteza.jpg" width="294" height="219" alt="correnteza" title="correnteza">
 </div>
-
-<p class="center">
-    <span>
-        <i class="rz-cinza">R</i>
-        <i class="rz-branco">Z</i>
-        <i class="rz-cinza"><%= phase.level %></i>
-    </span>
+<p class="frase-fase center">
+    RGB (255 - 0 - 0)
 </p>
 
 <%- footerpasscode %>

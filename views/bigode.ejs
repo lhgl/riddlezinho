@@ -18,7 +18,28 @@
     <link href="/styles/fases.css" rel="stylesheet">
     <link href="/styles/custom.css" rel="stylesheet">
     <script async src="/scripts/fases.js"></script>
-    <title><%= phase.name %></title>
+    <title>Eu não entro em avião!</title>
+    <style>
+        table.roteiro {
+            border-collapse: collapse;
+        }
+
+        table.roteiro td {
+            padding: 11px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        td.numero {
+            color: #00FF00;
+        }
+
+        td.cidade {
+            background-color: #808000;
+            color: #FFFF00;
+            border: 1px solid black;
+        }
+    </style>
 </head>
 <body>
 
@@ -34,22 +55,49 @@
     <span class="level-badge">Nível <span class="level-number"><%= phase.level %></span></span>
 </div>
 
-<h1 class="fase-titulo center">Fase <%= phase.number %></h1>
-
-<div class="center fase-construcao">
-    <p class="frase-fase center">🚧 Esta fase ainda está em construção.</p>
-    <p class="center">
-        O enigma desta fase será publicado em breve. Se você já conhece a senha,
-        digite-a abaixo para continuar sua jornada.
-    </p>
+<p class="frase-escondida" style="text-align: right; margin-right: 1rem; margin-top: 9rem;">
+    sentido único
+</p>
+<h1 class="fase-titulo center">Fase 53</h1>
+<div class="center">
+    <table class="roteiro">
+        <tr>
+            <td class="numero">1</td>
+            <td></td>
+            <td class="numero">2</td>
+        </tr>
+        <tr>
+            <td class="cidade">Karachi</td>
+            <td></td>
+            <td class="cidade">Paris</td>
+        </tr>
+        <tr>
+            <td class="cidade">Bangalore</td>
+            <td></td>
+            <td class="cidade">Gênova</td>
+        </tr>
+        <tr>
+            <td class="cidade">Calcutá</td>
+            <td></td>
+            <td class="cidade">Zurique</td>
+        </tr>
+        <tr>
+            <td rowspan="2"></td>
+            <td></td>
+            <td class="cidade">Veneza</td>
+        </tr>
+        <tr>
+            <td></td>
+            <td class="cidade">Praga</td>
+        </tr>
+    </table>
 </div>
-
-<p class="center">
-    <span>
-        <i class="rz-cinza">R</i>
-        <i class="rz-branco">Z</i>
-        <i class="rz-cinza"><%= phase.level %></i>
-    </span>
+<p class="frase-escondida" style="text-align: left; margin-left: 1rem;">
+    roteiro
+</p>
+<br>
+<p class="frase-fase center">
+    Viajar a pé?
 </p>
 
 <%- footerpasscode %>

@@ -12,6 +12,17 @@ p.frase-fase {
     margin: 2rem;
 }
 
+/* Pista escondida: texto preto no fundo preto, visível ao selecionar */
+p.frase-escondida {
+    color: black;
+    margin: 1rem;
+}
+
+.verde-et {
+    font-weight: bold;
+    color: #00FF00 !important;
+}
+
 i.rz-cinza {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     color: #808080;
